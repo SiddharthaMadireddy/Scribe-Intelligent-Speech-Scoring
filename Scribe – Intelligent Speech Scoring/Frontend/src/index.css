@@ -1,0 +1,74 @@
+:root {
+  --bg-dark: #000000;
+  --card-bg: rgba(25, 25, 25, 0.8);
+  --glass-border: rgba(255, 255, 255, 0.15);
+  --primary-gradient: linear-gradient(135deg, #ffffff 0%, #909090 100%);
+  --accent-blue: #ffffff;
+  --accent-purple: #ffffff;
+  --text-primary: #ffffff;
+  --text-secondary: #a1a1a6;
+  --text-muted: #86868b;
+  --success: #ffffff;
+  --warning: #aaaaaa;
+  --danger: #dddddd;
+  --font-heading: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+  --font-body: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+  --transition: all 0.3s cubic-bezier(0.4, 0, 0.2, 1);
+}
+
+* {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+  scrollbar-width: thin;
+  scrollbar-color: #555 transparent;
+}
+
+body {
+  font-family: var(--font-body);
+  background-color: var(--bg-dark);
+  color: var(--text-primary);
+  min-height: 100vh;
+  line-height: 1.6;
+  overflow-x: hidden;
+  background-image: none;
+}
+
+h1,
+h2,
+h3,
+h4,
+.scrybe-logo {
+  font-family: var(--font-heading);
+  letter-spacing: -0.02em;
+}
+
+.glass-card {
+  background: var(--card-bg);
+  backdrop-filter: blur(12px);
+  -webkit-backdrop-filter: blur(12px);
+  border: 1px solid var(--glass-border);
+  border-radius: 24px;
+  box-shadow: 0 8px 32px 0 rgba(0, 0, 0, 0.5);
+}
+
+.gradient-text {
+  color: #ffffff;
+}
+
+button {
+  cursor: pointer;
+  border: none;
+  outline: none;
+  font-family: var(--font-body);
+  transition: var(--transition);
+}
+
+a {
+  text-decoration: none;
+  color: inherit;
+}
+
+ul {
+  list-style: none;
+}
