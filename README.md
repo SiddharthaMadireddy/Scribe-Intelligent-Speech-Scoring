@@ -1,5 +1,5 @@
 <div align="center">
-  <h1>Scrybe 🎙️🧠</h1>
+  <h1>Scribe 🎙️🧠</h1>
   <p><i>Engineering intelligent systems where ideas connect like synapses to create powerful AI-driven solutions.</i></p>
 </div>
 
