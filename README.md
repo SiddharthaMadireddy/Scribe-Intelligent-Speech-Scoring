@@ -5,11 +5,11 @@
 
 ---
 
-## 📖 About Scrybe
+## 📖 About Scribe
 
-**Scrybe** is a breakthrough AI-driven application designed to evaluate video and audio responses against reference answers intelligently. By extracting media, performing high-fidelity transcription, generating frame-by-frame visual insights, and verifying semantic similarity, Scrybe's advanced ML pipeline gives instant, actionable feedback and highly predictable evaluation scores.
+**Scribe** is a breakthrough AI-driven application designed to evaluate video and audio responses against reference answers intelligently. By extracting media, performing high-fidelity transcription, generating frame-by-frame visual insights, and verifying semantic similarity, Scribe's advanced ML pipeline gives instant, actionable feedback and highly predictable evaluation scores.
 
-Whether you're practicing interview answers, pitching presentations, or assessing spoken assignments, Scrybe acts as your top-tier AI-powered evaluator.
+Whether you're practicing interview answers, pitching presentations, or assessing spoken assignments, Scribe acts as your top-tier AI-powered evaluator.
 
 **Status: 🟢 Whole Frontend and Backend Ready to Deploy**
 
